@@ -290,7 +290,7 @@ body {
 .links-container {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 20px;
 }
 
 /* リンクカード */
@@ -736,7 +736,7 @@ body {
   position: absolute;
   inset: 0;
   border-radius: 12px;
-  background: linear-gradient(135deg, rgba(204,0,0,0.35), rgba(240,180,41,0.25));
+  background: linear-gradient(135deg, rgba(0,100,255,0.35), rgba(0,200,255,0.25));
   opacity: 0;
   transition: opacity 0.3s ease;
   pointer-events: none;
@@ -745,7 +745,7 @@ body {
   transform: scale(1.06) translateY(-6px);
   box-shadow:
     0 0 40px rgba(240,180,41,0.6),
-    0 0 80px rgba(204,0,0,0.3),
+    0 0 80px rgba(0,100,255,0.3),
     0 20px 40px rgba(0,0,0,0.5);
 }
 .img-btn-card:hover::after {
